@@ -1,0 +1,31 @@
+{
+  "name": "sed-mini-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.ts",
+    "dev": "node --watch --env-file-if-exists=.env index.ts",
+    "db:migrate": "node --env-file-if-exists=.env src/migrate.ts",
+    "db:seed": "node --env-file-if-exists=.env src/seed.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1185.0",
+    "express": "^5.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "pg": "^8.0.0",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.0",
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.0.0",
+    "@types/swagger-ui-express": "^4.1.8",
+    "typescript": "^5.9.0"
+  }
+}

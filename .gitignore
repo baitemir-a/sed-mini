@@ -1,0 +1,8 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Generated Node.js files
+node_modules/
+dist/
